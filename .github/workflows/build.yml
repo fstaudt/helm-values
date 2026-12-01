@@ -23,7 +23,7 @@ jobs:
           docker-images: false
           swap-storage: true
       - name: "Setup Java"
-        uses: actions/setup-java@v6.1.0
+        uses: actions/setup-java@v6.3.0
         with:
           distribution: graalvm
           java-version: 21
