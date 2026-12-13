@@ -28,19 +28,6 @@ Finally, the Gradle plugin can also be used to generate and publish JSON schemas
 All business logic of the plugins is maintained in a [java shared library](helm-values-shared/README.md) published on maven Central repository.\
 This java library can be used to provide JSON schema generation for other IDE or build tools (e.g. Maven plugin).
 
-### Supported by
-
-<table width="100%">
-<tr>
-<td align="center">
-<img src="supports/SBS.svg" height="150" alt="SBS"/>
-
-[SBS software](https://www.sbs-software.com)
-
-</td>
-</tr>
-</table>
-
 ## JSON schemas
 
 ### Generated JSON schemas
